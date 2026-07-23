@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi there, I'm Kai
 
-<!--
-**KruseKai/KruseKai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a web developer passionate about building modern web applications.
 
-Here are some ideas to get you started:
+## Technologies & Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Languages:** JavaScript, HTML5, CSS3
+- **Frameworks & Libraries:** Vue.js
+- **Tools & Platforms:** Git, VS Code
+
+## GitHub Stats
+
+![KruseKai's GitHub stats](https://github-readme-stats.vercel.app/api?username=KruseKai&show_icons=true&theme=default)
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=KruseKai&layout=compact)
